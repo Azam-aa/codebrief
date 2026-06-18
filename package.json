@@ -1,0 +1,27 @@
+{
+  "name": "codebrief",
+  "version": "1.0.0",
+  "description": "Instantly generate codebase documentation for any project",
+  "bin": {
+    "codebrief": "./bin/codebrief.js"
+  },
+  "keywords": [
+    "documentation",
+    "codebase",
+    "readme-generator",
+    "cli",
+    "developer-tools",
+    "code-analysis",
+    "gsoc",
+    "onboarding",
+    "static-analysis"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "dependencies": {}
+}

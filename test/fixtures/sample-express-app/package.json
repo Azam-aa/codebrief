@@ -1,0 +1,9 @@
+{
+  "name": "sample-express-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.12.3",
+    "dotenv": "^8.2.0"
+  }
+}
